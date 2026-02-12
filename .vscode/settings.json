@@ -1,0 +1,16 @@
+{
+    "css.customData": [
+        "./.vscode/my-less.css-data.json"
+    ],
+    "mdk.uieditor": {
+        "left": {
+            "visible": true,
+            "width": 258
+        },
+        "right": {
+            "visible": true,
+            "width": 455
+        },
+        "device": "tablet"
+    }
+}
